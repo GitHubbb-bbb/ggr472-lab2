@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toronto Campus Buildings | GGR472 Lab 2</title>
+    
+    <!-- Mapbox GL JS -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.css' rel='stylesheet' />
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>University of Toronto Buildings</h1>
+        <p>Exploring campus infrastructure within Toronto's neighbourhood context</p>
+    </div>
+    
+    <div id="map"></div>
+    
+    <div class="info-panel">
+        <h3>About This Map</h3>
+        <p>Interactive map displaying UofT campus buildings overlaid on Toronto neighbourhood boundaries.</p>
+        <div class="legend">
+            <h4>Legend</h4>
+            <div class="legend-item">
+                <span class="legend-symbol" style="background-color: #E74C3C;"></span>
+                <span>Libraries</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-symbol" style="background-color: #3498DB;"></span>
+                <span>Classrooms</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-symbol" style="background-color: #F39C12;"></span>
+                <span>Engineering</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
